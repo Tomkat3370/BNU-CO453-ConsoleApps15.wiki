@@ -29,7 +29,7 @@ The Application should:
 ## Design: UML Activity Diagram
 
 ### Stage 1
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
+![Activity Diagram](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App01/Stage1%20Activity%20Diagram.jpg)
 
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
@@ -49,7 +49,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Web App Screenshots (16 Marks)
 *A screenshot of the Web App version of the distance converter should be placed here*
 
-## Testing: Black Box (30 Marks)
+## Testing: [Black Box](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/tree/master/ConsoleAppProject/Terminal%20Screenshots/App01%20BlackBox%20Tests) (30 Marks)
 
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
