@@ -40,10 +40,6 @@ The Application should:
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screenshots (16 Marks)
-![Initial Run](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/First%20Run.png)
-![OutputHeading](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/Print%20Heading%20working.png)
-![InputMiles](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/InputMiles%20method-1.png) 
-
 
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
@@ -54,19 +50,18 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 *A screenshot of the Web App version of the distance converter should be placed here*
 
 ## Testing: Black Box (30 Marks)
-![Black Box Test 01](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/BlackBox%20Test%20-%2001.png)
-![Black Box Test 02](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/BlackBox%20Test%20-%2002.png)
+
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 06 | Miles to Metres | miles = 2.0 | 3218.68 | 3218.68 | ok |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
