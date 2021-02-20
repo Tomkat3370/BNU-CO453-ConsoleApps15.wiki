@@ -70,9 +70,9 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No Error Message | Add Error Message and A Check for Invalid Data |
+| 02 | Invalid unit | choice = 55 | Error Message | No Error Message  | Add Error Message and A Check for Invalid Data |
+| 03 | Invalid number | choice = "miles" | Error Message | No Error Message  | Add Error Message and A Check for Invalid Data |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
