@@ -32,14 +32,14 @@ The Application should:
 ![Activity Diagram](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App01/Stage1%20Activity%20Diagram.jpg)
 
 ### Stage 3
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Activity Diagram](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App01/App01%20Stage3%20Activity%20Diagram%20UML.jpg)
 
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
-This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
+![App01 Class Diagram](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App01/App01%20Class%20Diagram.jpg)
 
 ## Console Testing: Screenshots (16 Marks)
+![Concole Testing](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/Terminal%20Screenshots/App01%20BlackBox%20Tests/Valid%20Data/BlackBox%20Test%20-%2012.png)
 
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
