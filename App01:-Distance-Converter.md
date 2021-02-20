@@ -71,15 +71,13 @@ The Application should:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message | No Error Message | Add Error Message and A Check for Invalid Data |
-| 01.1 | Invalid distance | miles = 1.0m | Error Message |  |  |
 | 02 | Invalid unit | choice = 55 | Error Message | No Error Message  | Add Error Message and A Check for Invalid Data |
-| 02.1 | Invalid unit | choice = 55 | Error Message | 55  |  |
 | 03 | Invalid number | choice = "miles" | Error Message, Application Crashed | No Error Message  | Add Error Message and A Check for Invalid Data |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Limited knowledge of C# coding means I do not fully understand how to add some of the more complex element, such as the use of an enumeration for the distance units.
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: Limited knowledge of C# coding means I do not fully understand how to add some of the more complex element, such as the use of an enumeration for the distance units.
+2. Improvement: Add a check and error message for all possible invalid data entries.
+3. Extension: Add more conversion options.
+4. Extension: Add more conversion calculations.
+5. Limitation: The way the application is programmed you need a separate calculation method for each conversion.
