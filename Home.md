@@ -5,7 +5,7 @@ I have always loved working with computers and dreamed of a job in IT, life took
 ## CO453 Lesson: Friday 09:30 Derek
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/wiki/App01:-Distance-Converter)   
-2. [App02: BMI Calculator]()   
+2. [App02: BMI Calculator](https://github.com/Tomkat3370/BNU-CO453-ConsoleApps15/wiki/App02:-BMI-Calculator)   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
 5. [App05: RPS Game]()
