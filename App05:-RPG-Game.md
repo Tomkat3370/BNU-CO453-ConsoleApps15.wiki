@@ -1,6 +1,6 @@
 The game contains the following features:
 1. The user can move an animated player in four directions, up, down, left and right. The character can also collect coins as they move.
-2. The moving animated enemy will try to stop the player from collecting coins by moving systematically. If the enemy hits the player then it's game over.
+2. The moving animated enemy will try to stop the player from collecting coins by moving systematically. If the enemy collides with the player then it's game over.
 3. As the player proceeds their score can be increased by collecting coins. The coins will be spawned randomly in a fixed position.
 4. As the player proceeds their energy as they move around.
 5. There will be a green, field like background.
